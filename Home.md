@@ -1,1 +1,1 @@
-Welcome to the CommCase wiki!
+Welcome to the CommCrate wiki!

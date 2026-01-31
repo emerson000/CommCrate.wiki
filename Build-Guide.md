@@ -13,7 +13,7 @@ This guide is primarily concerned with building the internal support structure, 
 
 ## Print Parts
 
-Download [CommCase_v0.1.zip](https://github.com/emerson000/CommCase/releases/download/v0.1/CommCase_v0.1.zip) to get all of the STL files.
+Download [CommCrate_v0.1.zip](https://github.com/emerson000/CommCrate/releases/download/v0.1/CommCrate_v0.1.zip) to get all of the STL files.
 
 ### Modules
 
