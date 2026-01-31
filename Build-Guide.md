@@ -78,8 +78,8 @@ The diagram below shows how to arrange the parts to form the foundation. The lef
 
 ### Mounting Gear
 
-- Mount the `Powerpole Distribution Block` to the `88mm Mount` using two `M4x12` screws.
-- Mount the `DC 12V to 5V Converter` to the left `57mm Mount` using two `M4x12` screws.
+- Mount the `Powerpole Distribution Block` to the `88mm Mount` using two `M4x10` screws.
+- Mount the `DC 12V to 5V Converter` to the left `57mm Mount` using two `M4x10` screws.
 - Mount the `Terminal Strip Block` to the `80mm Mount` using two screws.
     - Cut red and black barrier strips in half and insert them into one side.
     - Ensure the cut ends of the barrier strips are facing away from each other to prevent accidental contact.
@@ -406,9 +406,6 @@ The Raspberry Pi module as the ATAK server.
 - 4 × M2.5 screws (for mounting Pi to standoffs)
 - 4 × M4 × 10 mm screws (for cage assembly)
 
-**Tools Needed:**
-- Small Phillips screwdriver (#0 or #1)
-
 **Assembly:**
 
 1. **Mount the Raspberry Pi into the bottom cage**
@@ -464,6 +461,18 @@ With all of the individual modules wired and assembled, it's time to bring every
 
 ## Parts List
 
+### Tools
+
+| Item | Qty | Notes | Source | Link |
+|------|-----|-------|--------|------|
+| Precision Screwdriver Set | 1 | For M2.5, M3, M4 fasteners | Amazon | ⚠️ |
+| Powerpole Crimping Tool | 1 | For Anderson Powerpole contacts | Amazon | ⚠️ |
+| Wire Crimping Tool | 1 | For general wire terminals | Amazon | ⚠️ |
+| Assorted Crimp Terminal Kit | 1 | Automotive-style screw terminals | Amazon | ⚠️ |
+| Wire Cutters/Strippers | 1 | For cutting and stripping wire | Amazon | ⚠️ |
+| Multimeter | 1 | For testing continuity and voltage | Amazon | ⚠️ |
+| Needle-Nose Pliers | 1 | For tightening SMA connectors | Amazon | ⚠️ |
+
 ### Power & Protection
 
 | Item | Qty | Notes | Source | Link |
@@ -497,6 +506,7 @@ With all of the individual modules wired and assembled, it's time to bring every
 | Category 5E Panel Mount Adapter | 2 | | McMaster-Carr | [Link](https://www.mcmaster.com/1422N17/) |
 | HDMI Panel Mount Adapter | 1 | | Amazon | [Link](https://www.amazon.com/dp/B09WM99BF6) |
 | USB C Pigtails | 3+ | Sold as 5-pack | Amazon | [Link](https://www.amazon.com/dp/B0F1CW4337) |
+| Ethernet Cables | 4+ | Various lengths for internal routing | Amazon | ⚠️ |
 | Meshtastic Nodes | 1+ | Optional - only if using Meshtastic | Various | - |
 | Raspberry Pi 5 Kit | 1 | | Amazon | [Link](https://www.amazon.com/dp/B0GD51WVS4) |
 
@@ -514,8 +524,12 @@ With all of the individual modules wired and assembled, it's time to bring every
 |------|-----|-------|--------|------|
 | Terminal Block and Strip | 1 | Sold as 2-pack | Amazon | [Link](https://www.amazon.com/dp/B07CLX1VW5/) |
 | Assorted Powerpole Connectors | ? | Sold as assorted pack | Amazon | [Link](https://www.amazon.com/dp/B0FSDJNS2T) |
-| Assorted Wiring | ||Amazon | ⚠️ |
-| M4x10 Screws | 100 | | McMaster-Carr | ⚠️ |
+| Assorted Wiring | 1 | 22 AWG red/black/yellow wire | Amazon | ⚠️ |
+| Heat Shrink Tubing | 1 set | Various sizes for wire strain relief | Amazon | ⚠️ |
+| Zip Ties | 1 pack | For mounting nodes and router | Amazon | ⚠️ |
+| M2.5 Screws | 4 | For mounting Raspberry Pi | McMaster-Carr | ⚠️ |
+| M3 Machine Screws with Nuts | 4 | For Ethernet panel mount jacks | McMaster-Carr | ⚠️ |
+| M4x10 Screws | 100 | For module assembly | McMaster-Carr | ⚠️ |
 
 ### Case
 
