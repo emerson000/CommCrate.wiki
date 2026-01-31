@@ -80,7 +80,7 @@ The diagram below shows how to arrange the parts to form the foundation. The lef
 
 - Mount the `Powerpole Distribution Block` to the `88mm Mount` using two `M4x10` screws.
 - Mount the `DC 12V to 5V Converter` to the left `57mm Mount` using two `M4x10` screws.
-- Mount the `Terminal Strip Block` to the `80mm Mount` using two screws.
+- Mount the `Terminal Strip Block` to the `80mm Mount` using two `M5x10` screws.
     - Cut red and black barrier strips in half and insert them into one side.
     - Ensure the cut ends of the barrier strips are facing away from each other to prevent accidental contact.
 - Mount Meshtastic nodes on the center rails with zip ties.
@@ -459,13 +459,12 @@ With all of the individual modules wired and assembled, it's time to bring every
 
 | Item | Qty | Notes | Source | Link |
 |------|-----|-------|--------|------|
-| Precision Screwdriver Set | 1 | For M2.5, M3, M4 fasteners | Amazon | ⚠️ |
-| Powerpole Crimping Tool | 1 | For Anderson Powerpole contacts | Amazon | ⚠️ |
-| Wire Crimping Tool | 1 | For general wire terminals | Amazon | ⚠️ |
-| Assorted Crimp Terminal Kit | 1 | Automotive-style screw terminals | Amazon | ⚠️ |
-| Wire Cutters/Strippers | 1 | For cutting and stripping wire | Amazon | ⚠️ |
-| Multimeter | 1 | For testing continuity and voltage | Amazon | ⚠️ |
-| Needle-Nose Pliers | 1 | For tightening SMA connectors | Amazon | ⚠️ |
+| Precision Screwdriver Set | 1 | For M2.5, M3, M4 fasteners | Amazon | [Link](https://www.amazon.com/dp/B0822FS7Z6) |
+| Powerpole Crimping Tool | 1 | For Anderson Powerpole contacts | Amazon | [Link](https://www.amazon.com/dp/B08G8CQBL8) |
+| Assorted Crimp Terminal Kit | 1 | Automotive-style screw terminals | Amazon | [Link](https://www.amazon.com/dp/B0D9RXL1QJ) |
+| Wire Cutters/Strippers | 1 | For cutting and stripping wire | Amazon | [Link](https://www.amazon.com/dp/B0FDKBN33B) |
+| Multimeter | 1 | For testing continuity and voltage | Amazon | [Link](https://www.amazon.com/dp/B00KXX2OYY) |
+| Needle-Nose Pliers | 1 | For tightening SMA connectors | Amazon | [Link](https://www.amazon.com/dp/B08F7F5C8N) |
 
 ### Power & Protection
 
@@ -518,12 +517,13 @@ With all of the individual modules wired and assembled, it's time to bring every
 |------|-----|-------|--------|------|
 | Terminal Block and Strip | 1 | Sold as 2-pack | Amazon | [Link](https://www.amazon.com/dp/B07CLX1VW5/) |
 | Assorted Powerpole Connectors | ? | Sold as assorted pack | Amazon | [Link](https://www.amazon.com/dp/B0FSDJNS2T) |
-| Assorted Wiring | 1 | 22 AWG red/black/yellow wire | Amazon | ⚠️ |
-| Heat Shrink Tubing | 1 set | Various sizes for wire strain relief | Amazon | ⚠️ |
-| Zip Ties | 1 pack | For mounting nodes and router | Amazon | ⚠️ |
-| M2.5 Screws | 4 | For mounting Raspberry Pi | McMaster-Carr | ⚠️ |
+| Assorted Wiring | 1 | 22 AWG red/black/yellow wire | Amazon | [Link](https://www.amazon.com/dp/B07TX6BX47) |
+| Heat Shrink Tubing | 1 set | Various sizes for wire strain relief | Amazon | [Link](https://www.amazon.com/dp/B08N5246YB) |
+| Zip Ties | 1 pack | For mounting nodes and router | Amazon | [Link](https://www.amazon.com/dp/B0C2Z4L3S6) |
+| M2.5x6 Screws | 4 | For mounting Raspberry Pi | McMaster-Carr | [Link](https://www.mcmaster.com/91239A755/) |
 | M3 Machine Screws with Nuts | 4 | For Ethernet panel mount jacks | McMaster-Carr | ⚠️ |
-| M4x10 Screws | 100 | For module assembly | McMaster-Carr | ⚠️ |
+| M4x10 Screws | 100 | For module assembly | McMaster-Carr | [Link](https://www.mcmaster.com/91294A190/) |
+| M5x10 Screws | 2 | For the 5V distribution block | Amazon | ⚠️ |
 
 ### Case
 
