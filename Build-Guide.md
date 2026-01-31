@@ -1,23 +1,63 @@
 
+# CommCrate Build Guide
+
 > [!WARNING]
 > This guide is a work in progress. Content may be incorrect or missing. Contributions are welcome.
 
-This is a proof of concept for a modular emergency communications (EMCOMM) go-kit. The goal of this project is to make a kit that can have equipment swapped out easily without having to fabricate a new top panel. New modules can easily be modeled and implemented without impacting other components. The panel layout can also be moved between different size cases with minimal work. While this guide uses specific interior components such as the travel router and Meshtastic node, these are only for demonstration purposes. It is up to the user to decide what equipment they should put into the case to serve their specific use case.
+## 📦 Download STL Files
+
+**[⬇️ Download CommCrate_v0.1.zip](https://github.com/emerson000/CommCrate/releases/download/v0.1/CommCrate_v0.1.zip)** - Contains all STL files ready to print
+
+---
+
+## Overview
+
+This is a proof of concept for a modular emergency communications (EMCOMM) go-kit. The goal of this project is to make a kit that can have equipment swapped out easily without having to fabricate a new top panel. New modules can easily be modeled and implemented without impacting other components. The panel layout can also be moved between different size cases with minimal work.
+
+**Key Features:**
+- **Modular Design** - Swap equipment without redesigning the entire panel
+- **Case Agnostic** - Move layouts between different case sizes with minimal work
+- **Non-Destructive** - No drilling or permanent modifications to cases
+- **Interoperable** - Uses standard Powerpole connectors for compatibility
+
+While this guide uses specific interior components such as the travel router and Meshtastic node, these are only for demonstration purposes. It is up to the user to decide what equipment they should put into the case to serve their specific use case.
 
 ![Photo of final build](images/build-guide-cover.png)
 
+## Design Principles
+
+This system follows several key design guidelines:
+
+- **External Power** - Uses external 12V power via Powerpole connectors (not internal batteries)
+- **Powerpole Standard** - All 12V connections use Anderson Powerpole in **RRTT orientation** (Red-Right, Tongue-Top)
+- **Standard Dimensions** - Modules are 100mm wide (or 50mm for center panels), heights in 50mm increments
+- **3mm Top Panels** - Ensures consistent mounting across modules
+- **Friction-Fit Borders** - Case-specific borders hold modules without permanent modifications
+
+> **Important:** All Powerpole connectors must follow the RRTT standard: when looking at the front of the connector with the tongue pointing up, red (positive) should be on the right and black (negative) on the left. This ensures compatibility with standard amateur radio equipment.
+
 ## Not Covered In This Guide
+
 This guide is primarily concerned with building the internal support structure, the module enclosures, and the electrical wiring. This guide does not cover:
 
-- How to setup Raspberry Pi as an ATAK server - The author uses and recommends [OpenTakServer]([https://docs.opentakserver.io/](https://docs.opentakserver.io/))
+- How to setup Raspberry Pi as an ATAK server - The author uses and recommends [OpenTakServer](https://docs.opentakserver.io/)
 - Building or configuring Meshtastic nodes
 - Travel router setup and programming
 
+## Supported Cases
+
+Border pieces are available for:
+- **Pelican 1400** - Premium waterproof case
+- **Strongway 13"** - Budget-friendly alternative
+
+New borders can be designed for other cases while reusing all internal modules.
+
 ## Print Parts
 
-Download [CommCrate_v0.1.zip](https://github.com/emerson000/CommCrate/releases/download/v0.1/CommCrate_v0.1.zip) to get all of the STL files.
-
 ### Modules
+
+> [!TIP]
+> Print top faceplates facing down on the build plate to ensure they have a consistent, smooth texture.
 
 Modules are the enclosures for individual components. Each module typically consists of a top and bottom piece that snap together. Print quantities depend on your specific configuration.
 
@@ -55,7 +95,7 @@ Structural components form the internal framework that holds everything together
 
 ### Borders
 
-Border pieces provide mounting points and support for specific case types. Choose the borders that match your case.
+Border pieces provide mounting points and support for specific case types. Choose the borders that match your case. Print the borders facing down on the build plate.
 
 | File Name | Description | Qty |
 |-----------|-------------|---------------|
