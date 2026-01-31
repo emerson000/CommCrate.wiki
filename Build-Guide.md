@@ -131,75 +131,69 @@ All 12 V power uses Anderson Powerpole (PP) connectors. 5 V devices are fed from
 
 ```
 
-#### 1. Powerpole Distribution Block Preparation
+1. **Powerpole Distribution Block Preparation**
+   - The Powerpole distribution block will receive power from the **Power Module** (which you'll build later with the panel mount Powerpole connector, fuse, and master switch).
+   
+   > Tip: Use ~22 AWG wire for the low‑current runs shown here. Size up if you plan to add higher‑draw loads later.
 
-The Powerpole distribution block will receive power from the **Power Module** (which you'll build later with the panel mount Powerpole connector, fuse, and master switch).
+2. **12 V to 5 V Converter**
+   - From the 12 V bus, run:
+     - **+12 V (red)** from below the Powerpole distribution block (where switch box will go) to the **input +** terminal of the 12 V‑to‑5 V converter.
+     - **0 V (black)** from the Powerpole distribution block to the **input –** terminal of the converter.
+   - This converter now provides a regulated 5 V rail for the Raspberry Pi, Meshtastic node, and travel router.
 
-> Tip: Use ~22 AWG wire for the low‑current runs shown here. Size up if you plan to add higher‑draw loads later.
+3. **5 V Distribution Block**
+   - On the **output** side of the converter, run:
+     - **+5 V (red, 22 AWG)** from the converter + output to the + bus on the 5 V distribution block.
+     - **0 V (black, 22 AWG)** from the converter – output to the – bus on the 5 V distribution block.
+   - All 5 V devices home‑run back to this block so they share a common ground with the 12 V system.
 
-#### 2. 12 V to 5 V Converter
+4. **Future Switch Box and Fan Modules (12 V)**
+   - Pre-wire for a future 12 V switch box and fan modules so they can just plug in later.
+   
+   - **Switch box feed**
+     - From the 12 V side of the converter (same point as the converter input), run a **+12 V lead** down to the area where the switch box module will sit.
+     - Terminate this lead with a **red Powerpole**. This will be the main 12 V feed into the future switch box.
+   
+   - **Common negative for fans**
+     - From the converter's negative (or the 12 V negative bus), run a **0 V lead** to the Powerpole distribution block, if it isn't already tied in.
+     - From that common negative, split off two **0 V leads**:
+       - One to the **bottom‑left** Powerpole pair.
+       - One to the **bottom‑right** Powerpole pair.
+     - These negative Powerpoles will be used by the future fan modules.
+   
+   - **Positive for fans**
+     - From the switch box area, run a single **+12 V lead** that connects to both fans:
+       - Terminate with a **red Powerpole** at the **bottom‑left** fan location.
+       - Continue the wire to terminate with a **red Powerpole** at the **bottom‑right** fan location.
+     - This creates a total of **3 red Powerpole connectors**: one for the switch box feed and two for the fans.
+     - Each fan module will get +12 V from this daisy‑chained wire and 0 V from the distribution block.
 
-1. From the 12 V bus, run:
-   - **+12 V (red)** from below the Powerpole distribution block (where switch box will go) to the **input +** terminal of the 12 V‑to‑5 V converter.
-   - **0 V (black)** from the Powerpole distribution block to the **input –** terminal of the converter.
-2. This converter now provides a regulated 5 V rail for the Raspberry Pi, Meshtastic node, and travel router.
+5. **Powering the Network Switch and Router**
+   - **Netgear switch (12 V)**
+     - Cut the original DC barrel connector off the Netgear power cable to create a pigtail.
+     - Identify the **positive** conductor (usually marked) and crimp/solder it to a **red Powerpole contact**.
+     - Connect the **negative** conductor to a **black Powerpole contact**.
+     - Plug this new Powerpole pigtail into:
+       - **Positive**: the same +12 V point that feeds the future switch box.
+       - **Negative**: any 0 V position on the Powerpole distribution block.
+   
+   - **5 V devices (Pi, Meshtastic node, travel router)**
+     - Use USB‑C (or appropriate) pigtails for each device.
+     - For each pigtail:
+       - Tie the **+5 V wire** into a separate position on the **+5 V bus** of the 5 V distribution block.
+       - Tie the **ground wire** into the **– bus** of the 5 V distribution block.
+     - Route:
+       - One pigtail to the Raspberry Pi location.
+       - One pigtail to the Meshtastic node.
+       - One pigtail to the travel router.
 
-#### 3. 5 V Distribution Block
-
-1. On the **output** side of the converter, run:
-   - **+5 V (red, 22 AWG)** from the converter + output to the + bus on the 5 V distribution block.
-   - **0 V (black, 22 AWG)** from the converter – output to the – bus on the 5 V distribution block.
-2. All 5 V devices home‑run back to this block so they share a common ground with the 12 V system.
-
-#### 4. Future Switch Box and Fan Modules (12 V)
-
-Pre-wire for a future 12 V switch box and fan modules so they can just plug in later.
-
-1. **Switch box feed**
-   - From the 12 V side of the converter (same point as the converter input), run a **+12 V lead** down to the area where the switch box module will sit.
-   - Terminate this lead with a **red Powerpole**. This will be the main 12 V feed into the future switch box.
-
-2. **Common negative for fans**
-   - From the converter's negative (or the 12 V negative bus), run a **0 V lead** to the Powerpole distribution block, if it isn't already tied in.
-   - From that common negative, split off two **0 V leads**:
-     - One to the **bottom‑left** Powerpole pair.
-     - One to the **bottom‑right** Powerpole pair.
-   - These negative Powerpoles will be used by the future fan modules.
-
-3. **Positive for fans**
-   - From the switch box area, run a single **+12 V lead** that connects to both fans:
-     - Terminate with a **red Powerpole** at the **bottom‑left** fan location.
-     - Continue the wire to terminate with a **red Powerpole** at the **bottom‑right** fan location.
-   - This creates a total of **3 red Powerpole connectors**: one for the switch box feed and two for the fans.
-   - Each fan module will get +12 V from this daisy‑chained wire and 0 V from the distribution block.
-
-#### 5. Powering the Network Switch and Router
-
-1. **Netgear switch (12 V)**
-   - Cut the original DC barrel connector off the Netgear power cable to create a pigtail.
-   - Identify the **positive** conductor (usually marked) and crimp/solder it to a **red Powerpole contact**.
-   - Connect the **negative** conductor to a **black Powerpole contact**.
-   - Plug this new Powerpole pigtail into:
-     - **Positive**: the same +12 V point that feeds the future switch box.
-     - **Negative**: any 0 V position on the Powerpole distribution block.
-
-2. **5 V devices (Pi, Meshtastic node, travel router)**
-   - Use USB‑C (or appropriate) pigtails for each device.
-   - For each pigtail:
-     - Tie the **+5 V wire** into a separate position on the **+5 V bus** of the 5 V distribution block.
-     - Tie the **ground wire** into the **– bus** of the 5 V distribution block.
-   - Route:
-     - One pigtail to the Raspberry Pi location.
-     - One pigtail to the Meshtastic node.
-     - One pigtail to the travel router.
-
-#### 6. RF and Ethernet Routing
-
-1. Attach an SMA pigtail to the Meshtastic node's RF connector and route it to the center where the antenna will mount on the center panel.
-2. Run two Ethernet cables from the travel router:
-   - One from the **WAN** port.
-   - One from the **LAN** port.
-3. Dress these cables to the center panel area so they're ready to plug into the center panel module.
+6. **RF and Ethernet Routing**
+   - Attach an SMA pigtail to the Meshtastic node's RF connector and route it to the center where the antenna will mount on the center panel.
+   - Run two Ethernet cables from the travel router:
+     - One from the **WAN** port.
+     - One from the **LAN** port.
+   - Dress these cables to the center panel area so they're ready to plug into the center panel module.
 
 
 ![Wiring](images/build-guide-wiring.png)
