@@ -1,5 +1,6 @@
 
-# CommCrate Build Guide
+
+[![GitHub stars](https://img.shields.io/github/stars/emerson000/CommCrate?style=social)](https://github.com/emerson000/CommCrate)
 
 > [!WARNING]
 > This guide is a work in progress. Content may be incorrect or missing. Contributions are welcome.
