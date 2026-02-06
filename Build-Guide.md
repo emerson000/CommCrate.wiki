@@ -5,7 +5,7 @@
 > [!WARNING]
 > This guide is a work in progress. Content may be incorrect or missing. Contributions are welcome.
 
-## 📦 Download STL Files
+## Download STL Files
 
 **[⬇️ Download CommCrate_v0.1.zip](https://github.com/emerson000/CommCrate/releases/download/v0.1/CommCrate_v0.1.zip)** - Contains all STL files ready to print
 
@@ -23,7 +23,7 @@ This is a proof of concept for a modular emergency communications (EMCOMM) go-ki
 
 While this guide uses specific interior components such as the travel router and Meshtastic node, these are only for demonstration purposes. It is up to the user to decide what equipment they should put into the case to serve their specific use case.
 
-![Photo of final build](images/build-guide-cover.png)
+![Photo of final build](https://github.com/emerson000/CommCrate/wiki/images/build-guide-cover.png)
 
 ## Design Principles
 
